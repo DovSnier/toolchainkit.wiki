@@ -1,4 +1,43 @@
+## v0.0.2
 
+### Listener
+
+- IOnClickListener
+
+  > 1. 公共抽象点击监听器;
+
+- IOnItemClickListener
+
+  > 1. 公共抽象Item 点击监听器;
+
+
+### Presenter
+
+- ~~BaseFragmentPresenter~~
+
+  > 1. 已删除，该版本`不兼容`
+
+- ~~BasePresenter~~
+
+  > 1. 已删除，该版本`不兼容`
+
+- BaseCompatPresenter
+
+  > 1. 通用且兼容生命周期的Presenter 基础类;
+  > 2. 提供基础的暂存执行能力;
+
+
+### View
+
+- BaseCompatFragment
+
+  > 1. 通用且兼容生命周期的Fragment 基础类;
+  > 2. 提供基础的线程句柄能力;
+
+- BaseCompatActivity
+
+  > 1. 通用且兼容生命周期的Activity 基础类;
+  > 2. 提供基础的线程句柄能力;
 
 ## v0.0.1
 
