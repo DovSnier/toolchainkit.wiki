@@ -1,3 +1,32 @@
+
+## v0.0.3
+
+
+Gradle Dependencies:
+
+```
+// 默认支持版本
+implementation 'com.dvsnier:base:0.0.2+'
+implementation 'com.dvsnier:common:0.0.3'
+
+
+// 建议版本
+implementation 'com.dvsnier:base:0.0.3'
+implementation 'com.dvsnier:common:0.0.3'
+```
+
+
+### Compat
+
+- ICompatBaseView
+
+  > 1. 基础兼容View 接口类;
+
+- ICompatView
+
+  > 1. View 接口类;
+
+
 ## v0.0.2
 
 
