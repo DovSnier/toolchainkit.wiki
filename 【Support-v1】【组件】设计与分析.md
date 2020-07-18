@@ -1,3 +1,23 @@
+## v0.0.2
+
+
+Gradle Dependencies:
+
+```
+// 默认支持版本
+implementation 'com.dvsnier:base:0.0.1+'
+implementation 'com.dvsnier:support-v1:0.0.2'
+
+// 建议版本
+implementation 'com.dvsnier:base:0.0.2'
+implementation 'com.dvsnier:support-v1:0.0.2'
+```
+
+
+### Describe
+
+  > 1. 编译依赖更新;
+
 
 ## v0.0.1
 
