@@ -1,6 +1,12 @@
 
 ## v0.0.2
 
+Gradle Dependencies:
+
+```
+implementation 'com.dvsnier:base:0.0.2'
+```
+
 ### Adapter
 
 - AbstractRecyclerViewAdapter
@@ -57,6 +63,13 @@
   > 2. 提供`可视范围`暂存并执行(延迟执行)线程句柄;
 
 ## v0.0.1
+
+
+Gradle Dependencies:
+
+```
+implementation 'com.dvsnier:base:0.0.1'
+```
 
 
 ### Adapter
