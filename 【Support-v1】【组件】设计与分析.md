@@ -1,6 +1,12 @@
 
 ## v0.0.1
 
+Gradle Dependencies:
+
+```
+implementation 'com.dvsnier:base:0.0.1'
+```
+
 ### Presenter
 
 - SupportFragmentPresenter
