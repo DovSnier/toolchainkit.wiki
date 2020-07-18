@@ -1,11 +1,14 @@
 
 ## v0.0.1
 
+
 Gradle Dependencies:
 
 ```
 implementation 'com.dvsnier:base:0.0.1'
+implementation 'com.dvsnier:support-v1:0.0.1'
 ```
+
 
 ### Presenter
 
