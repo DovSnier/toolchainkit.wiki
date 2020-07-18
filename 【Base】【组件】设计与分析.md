@@ -1,3 +1,30 @@
+## v0.0.3
+
+
+Gradle Dependencies:
+
+```
+implementation 'com.dvsnier:base:0.0.3'
+```
+
+### Adapter
+
+- IAdapter
+
+  > 1. 通用`RecyclerView` 适配器接口类;
+
+### ViewHolder
+
+- ~~IBaseViewHolder~~
+
+### View
+
+- IRecyclerView
+
+  > 1. 通用`RecyclerView` 接口类;
+
+- ~~ICompatV1BaseView~~
+
 
 ## v0.0.2
 
@@ -98,7 +125,7 @@ implementation 'com.dvsnier:base:0.0.1'
   > 1. Bean 的顶层抽象封装类;
 
 
-### Holder
+### ViewHolder
 
 - BaseViewHolder
 
